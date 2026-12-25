@@ -78,19 +78,3 @@ Software engineer focused on quality assurance and test automation. I work acros
 
 - Designed transaction-scenario test cases and documented defects.
 - Automated collection runs and validated authentication, CRUD operations, and API responses.
-
-## Education
-
-**Rajshahi University of Engineering & Technology**  
-Bachelor of Science in Computer Science & Engineering · CGPA: 3.42
-
-## Problem solving & competitions
-
-- Solved **500+ problems on Codeforces** and **100+ on LeetCode**.
-- **13th place**, CodeSmash 2020 (individual).
-- **41st place**, GyanJam 2024 (team).
-
-## Training
-
-**Road to SDET · Regular Batch 17** · November 2025 – March 2026  
-Topics: manual, API, performance, security, and UI automation testing.
