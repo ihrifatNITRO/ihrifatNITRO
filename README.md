@@ -19,8 +19,10 @@ Software engineer focused on quality assurance and test automation. I work acros
 - **AI-native development:** Agentic workflows and MCP tools for feature implementation, debugging, defect investigation, and fix verification.
 - **Quality engineering:** Manual, API, performance, security, and end-to-end testing.
 - **Automation:** Playwright, Selenium WebDriver, TestNG, JUnit 5, Postman, Newman, Vitest, and Supertest.
+- **Automation design & integrations:** Page Object Model, Faker-based test data, session-state management, Gmail API/OAuth2, and CI reporting.
 - **Performance:** Apache JMeter and k6, including load, stress, spike, and soak testing.
-- **Backend engineering:** Django, Celery, Node.js/Express, REST and WebSocket APIs, microservices, PostgreSQL, Redis, and Docker Compose.
+- **Backend engineering:** Django, Celery, Node.js/Express, REST and WebSocket APIs, microservices, PostgreSQL, Redis, Prisma, Socket.IO, and Docker Compose.
+- **Web scraping:** Selenium and BeautifulSoup for dynamic web data.
 
 ## Technical skills
 
@@ -48,9 +50,11 @@ Software engineer focused on quality assurance and test automation. I work acros
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
