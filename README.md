@@ -1,59 +1,96 @@
-# 💫 About Me:
+<h1 align="center">Ismail Hossain</h1>
 
-Hi there, I'm Ismail! 👋
+<p align="center"><strong>Software Engineer | QA & Test Automation</strong></p>
 
-I'm a recent Computer Science and Engineering graduate with a dual passion for **Software Development** and **Quality Assurance**. I enjoy building efficient backend systems and innovative machine learning models, while equally prioritizing rigorous testing to ensure they are secure, performant, and reliable. I enjoy solving complex problems by considering them from both a developer's and a tester's perspective.
+<p align="center">
+  <a href="https://linkedin.com/in/ismail-hossain-1439a21a3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ihrifat2020@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/ihrifatNITRO"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-# 💻 Tech Stack:
-## Programming Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-## Development
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![Django-REST](https://img.shields.io/badge/django%20rest-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-## Software Testing
-![Manual Testing](https://img.shields.io/badge/Manual%20Testing-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Newman](https://img.shields.io/badge/Newman-333333?style=for-the-badge&logo=postman&logoColor=white)
-![JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-00a2b8?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=Selenium&logoColor=white)
-## Databases
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
-## ML/DL
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-## Others
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+<p align="center">Dhaka, Bangladesh · CSE graduate, Rajshahi University of Engineering & Technology</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ihrifatNITRO&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ihrifatNITRO&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ihrifatNITRO&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## About
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ihrifatNITRO&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+Software engineer focused on quality assurance and test automation. I work across manual, API, performance, security, and end-to-end testing, and use an engineering mindset to investigate defects, verify fixes, and improve software reliability.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ihrifatNITRO&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Focus areas
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ismail-hossain-1439a21a3) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ihrifat2020@gmail.com) 
+- **Quality engineering:** Manual, API, performance, security, and E2E testing
+- **Automation:** Playwright, Selenium, TestNG, JUnit, Postman, and Newman
+- **Performance:** Apache JMeter and k6
+- **Development:** Python, TypeScript, JavaScript, Java, C/C++, Django, and React
 
----
-[![](https://visitcount.itsvg.in/api?id=ihrifatNITRO&icon=0&color=0)](https://visitcount.itsvg.in)
+## Technical skills
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Testing & automation**  
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Apache JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+
+**Frameworks, data & tools**  
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+## Experience
+
+**Software Engineer (QA Focused) · Avian BPO & IT**  
+*January 2026 – October 2026*
+
+- Analyzed competitor applications and user requirements to map features, integrations, and mock-ups.
+- Organized workflows, requirements, and project progress using internal project-management tools.
+- Performed manual, API, and device testing across Docker, staging, and production environments with Postman, Bash, and MCP tools.
+- Used agentic engineering workflows to implement features, investigate defects, debug code, and verify fixes.
+
+## Featured projects
+
+### [Daily Finance E2E Test Automation](https://github.com/ihrifatNITRO/dailyfinance-automation-playwright)
+*Playwright · TypeScript · Faker.js · Gmail API · GitHub Actions*
+
+- Built a modular end-to-end UI test framework using the Page Object Model.
+- Generated synthetic test data and managed session state for sequential user-lifecycle workflows.
+- Integrated Gmail API email verification and GitHub Actions, with HTML reports and failure artifacts.
+
+### [Herokuapp Performance Testing](https://github.com/ihrifatNITRO/herokuapp-performance-testing)
+*Apache JMeter · Java · Microsoft Excel*
+
+- Load- and stress-tested REST APIs, reporting a 120,000-user workload at 2.78 TPS with a negligible error rate.
+- Identified a bottleneck at 11,334 concurrent samples and analyzed response time, throughput, and errors.
+
+### [Dmoney API Testing](https://github.com/ihrifatNITRO/dmoney-transaction-b17)
+*Postman · Newman · JavaScript*
+
+- Designed transaction-scenario test cases and documented defects.
+- Automated collection runs and validated authentication, CRUD operations, and API responses.
+
+## Education
+
+**Rajshahi University of Engineering & Technology**  
+Bachelor of Science in Computer Science & Engineering · CGPA: 3.42
+
+## Problem solving & competitions
+
+- Solved **500+ problems on Codeforces** and **100+ on LeetCode**.
+- **13th place**, CodeSmash 2020 (individual).
+- **41st place**, GyanJam 2024 (team).
+
+## Training
+
+**Road to SDET · Regular Batch 17** · November 2025 – March 2026  
+Topics: manual, API, performance, security, and UI automation testing.
