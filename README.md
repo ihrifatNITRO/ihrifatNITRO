@@ -60,20 +60,20 @@ Software engineer focused on quality assurance and test automation. I work acros
 
 ## Featured projects
 
-### Daily Finance E2E Test Automation
+### [Daily Finance E2E Test Automation](https://github.com/ihrifatNITRO/dailyfinance-automation-playwright)
 *Playwright · TypeScript · Faker.js · Gmail API · GitHub Actions*
 
 - Built a modular end-to-end UI test framework using the Page Object Model.
 - Generated synthetic test data and managed session state for sequential user-lifecycle workflows.
 - Integrated Gmail API email verification and GitHub Actions, with HTML reports and failure artifacts.
 
-### Herokuapp Performance Testing
+### [Herokuapp Performance Testing](https://github.com/ihrifatNITRO/herokuapp-performance-testing)
 *Apache JMeter · Java · Microsoft Excel*
 
 - Load- and stress-tested REST APIs, reporting a 120,000-user workload at 2.78 TPS with a negligible error rate.
 - Identified a bottleneck at 11,334 concurrent samples and analyzed response time, throughput, and errors.
 
-### Dmoney API Testing
+### [Dmoney API Testing](https://github.com/ihrifatNITRO/dmoney-transaction-b17)
 *Postman · Newman · JavaScript*
 
 - Designed transaction-scenario test cases and documented defects.
